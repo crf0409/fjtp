@@ -1,0 +1,80 @@
+# 压缩包 / archives
+*.zip
+*.tar
+*.tar.gz
+*.tar.zst
+*.tgz
+*.7z
+*.rar
+*.gz
+*.bz2
+*.xz
+*.zst
+
+# 模型与权重 / model weights
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.hdf5
+*.bin
+*.safetensors
+*.onnx
+*.tflite
+*.pkl
+*.joblib
+*.model
+*.weights
+*.npy
+*.npz
+
+# 数据文件 / large data
+*.csv.gz
+*.parquet
+*.arrow
+*.feather
+*.pcapng
+*.pcap
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 日志 / logs
+*.log
+logs/
+
+# 环境 / env
+.env
+.venv/
+venv/
+env/
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 输出 / outputs (keep structure, not content)
+outputs/
+results/
+figures/
+artifacts/
+checkpoints/

@@ -1,0 +1,33 @@
+{
+  "features": [
+    "seatNum",
+    "advDays",
+    "bkdNum",
+    "loadFactor",
+    "tktPrice",
+    "compPrice",
+    "priceDiff",
+    "estIncome",
+    "estCost",
+    "estMargContr",
+    "hasPolicy",
+    "isExclusive",
+    "loadFactorYoY",
+    "loadFactorMoM",
+    "loadFactorT7",
+    "loadFactorT15",
+    "execRateYoY",
+    "execRateMoM",
+    "cancelRateT30",
+    "cancelRateYoY"
+  ],
+  "high_threshold": 0.8799999999999999,
+  "low_threshold": 0.49,
+  "temperature": 1.0913704633712769,
+  "val_auc": 0.9295492895637827,
+  "test_auc": 0.635553475219123,
+  "test_results": [
+    {
+      "level": "中风险",
+      "rate": 0.15574650912996776,
+      "ok": 
