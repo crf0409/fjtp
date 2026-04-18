@@ -36,6 +36,48 @@
 *.pcapng
 *.pcap
 
+# GROMACS / MD 模拟文件 / MD simulation data
+*.trr
+*.xtc
+*.edr
+*.xvg
+*.tpr
+*.cpt
+*.gro
+*.dcd
+*.dms
+*.psf
+md_simulation/
+md_output/
+
+# 大型文档 / large documents (not code)
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.xlsx
+*.xls
+
+# GROMACS backup files
+\#*\#
+
+# 视频文件 / video
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# 大型地理/遥感数据 / large geo data
+*.tif
+*.tiff
+*.dat
+*.enp
+*.ovr
+
+# 大型图像数据集 / large image datasets
+herlev/
+
 # Python
 __pycache__/
 *.py[cod]
